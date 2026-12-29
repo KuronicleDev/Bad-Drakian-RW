@@ -23,7 +23,7 @@
 	"Jackalvolk", "Panthervolk", "Lynxvolk", "Leopardvolk", "Monkeyvolk", "Birdvolk", "Sealvolk", "Frogvolk",
 	"Batvolk", "Ottervolk", "Cowvolk", "Bullvolk", "Beevolk", "Drakianvolk", "Dragonvolk", "Monstervolk", "Chimeravolk",
 	"Zebravolk", "Pegasusvolk", "Alicornvolk", "Griffonvolk", "Unicornvolk", "Jackalopevolk", "Chupacabravolk", "Raccoonvolk", 
-	"Antvolk", "Bugvolk", "Insectvolk", "Spidervolk, "Beetlevolk", "Roachvolk"
+	"Antvolk", "Bugvolk", "Insectvolk", "Spidervolk", "Beetlevolk", "Roachvolk"
 	)
 
 	species_traits = list(
