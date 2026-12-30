@@ -22,7 +22,8 @@
 	"Donkeyvolk", "Hyenavolk", "Deervolk", "Bearvolk", "Pandavolk", "Coyotevolk", "Moosevolk", "Rakunvolk",
 	"Jackalvolk", "Panthervolk", "Lynxvolk", "Leopardvolk", "Monkeyvolk", "Birdvolk", "Sealvolk", "Frogvolk",
 	"Batvolk", "Ottervolk", "Cowvolk", "Bullvolk", "Beevolk", "Drakianvolk", "Dragonvolk", "Monstervolk", "Chimeravolk",
-	"Zebravolk", "Pegasusvolk", "Alicornvolk", "Griffonvolk", "Unicornvolk", "Jackalopevolk", "Chupacabravolk", "Raccoonvolk"
+	"Zebravolk", "Pegasusvolk", "Alicornvolk", "Griffonvolk", "Unicornvolk", "Jackalopevolk", "Chupacabravolk", "Raccoonvolk",
+	"Antvolk", "Bugvolk", "Insectvolk", "Spidervolk", "Beetlevolk", "Roachvolk"
 	)
 
 	species_traits = list(
